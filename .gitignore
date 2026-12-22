@@ -1,0 +1,27 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/uploads/
+*.pyc
+
+# Environment and secrets
+.env.*
+!.env.example
+
+# Python cache and testing
+*.pyo
+.mypy_cache/
+
+# Personal documents
+data/raw/
+
+# Vector database
+vector_store/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE files
+.vscode/
+.idea/

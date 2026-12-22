@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+streamlit
+pymupdf
+sentence-transformers
+chromadb
+python-dotenv
+pydantic
+python-multipart
+pytest
+requests
